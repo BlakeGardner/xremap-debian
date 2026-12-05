@@ -1,0 +1,42 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Sat, 05 Dec 2026 16:00:37 +0000
+Description: xremap Debian/Ubuntu packages
+Label: xremap
+Origin: xremap
+Suite: stable
+MD5Sum:
+ b4942af639a1930b6946e1501a92ab4b              185 Release
+ fda7cd479697c895bdc5704803696a22           242242 main/binary-amd64/Packages
+ b23bea3fc1cbf28208e4e3ed14e679a1            42946 main/binary-amd64/Packages.gz
+ 323476cd544161f16808aa5b48d062b3           242176 main/binary-arm64/Packages
+ 320e4112886d49431688124121e1a40b            42934 main/binary-arm64/Packages.gz
+SHA1:
+ 4bcdfd0128a7dd7cf91d09b545f5de7d54b28a5e              185 Release
+ 55f2b74db4e4473fdc37d57ee7eb74be8e1f3db5           242242 main/binary-amd64/Packages
+ 241bcd96bf4fabf245c05a9f4d6faae8bf14fa00            42946 main/binary-amd64/Packages.gz
+ 77ced3fc1336d71f01f4f6d5058d3df45a75658f           242176 main/binary-arm64/Packages
+ 77393fe03adc75dd38c2d27d8ad19f22ade2588c            42934 main/binary-arm64/Packages.gz
+SHA256:
+ 199df3f222556ddde2a482d61a771d86c29e8d94d0567c38b2652aac14b7ae2b              185 Release
+ 1570e8385878096bd40ca0b99332fe01cb3bc3d39a9a72ff196d0ff3e8892db7           242242 main/binary-amd64/Packages
+ a6a5289e0eb5f08031c59548ecfc47f7ca113e479e39918b72675947f46f267d            42946 main/binary-amd64/Packages.gz
+ 7f95fd1d11f057d3c055a0390744be51016a5cab28cbef71dae4a8699620a51e           242176 main/binary-arm64/Packages
+ fc3a71dc48b473928d6687b515433c40d10d04df64bd2ce8877021ab29343617            42934 main/binary-arm64/Packages.gz
+SHA512:
+ f53eb52db1e5fbf40d1227f4754e5c28b3b9c81a8f9358a7c050ee8ecd7d3ac0ccee164f0d2352cbd2fc53508979a6fae50c224bd59a7f87759ef88de1151f6d              185 Release
+ c3afecfba510d254f54cd934e8c23054b37b6df7ed29d383bedc86c86022dad84130b75cf8566e3aa5efabd53fb68c7b9e04f7b43bb260055db82fa3257a55cf           242242 main/binary-amd64/Packages
+ 47a6bd58e29d3dc6510481513c4f1389d60f402a4141a317a2c4b0b1e39d465cb1bc04bd20f8c768f9428711485cc1d5fe51be3d1d79ddd2ad2f3231fdf080be            42946 main/binary-amd64/Packages.gz
+ 848919730218816eb6e9d15fbca69fb27a44b2ab516e39417e468edaf8742c136ef4adf16b242b290c43951842b14fc9e936458dd514e19e89acdd2c14c3904a           242176 main/binary-arm64/Packages
+ f69924e3794c5f017de2a2e7d48d99c564f076fdf19967f0a53dbd7bd01cfed0f12ca01ac53c22ef80b54c9e7fbfaba49fe9e7bcf428805c7b67a2fecd742a2c            42934 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQR8ZF7oOffS6C16Iu9MWR6PXR7PIAUCaxQ1JQAKCRBMWR6PXR7P
+IKT5AP0RjViVcwC3ppjy/WSIBeLllGA8/ipeGFxZ6JoECFTFXwD/Q7TW41ba4eYo
+WHcfefdbp+NEWI8/Rx/9dEG0wWzOXwI=
+=PHuk
+-----END PGP SIGNATURE-----
